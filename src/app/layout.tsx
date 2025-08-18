@@ -23,7 +23,7 @@ export default function App({ children }: AppProps) {
                 <footer className="bg-gray-800/50 py-4 backdrop-blur-sm">
                     <div className="container mx-auto text-center">
                         <p className="text-gray-400 text-sm">
-                            &copy; chxikvia.tech | Design by{" "}
+                            &copy; ge-en.vercel.app | Design by{" "}
                             <a
                                 href="https://github.com/BEQSONA-cmd"
                                 className="text-blue-400 hover:text-blue-300 transition-colors"
