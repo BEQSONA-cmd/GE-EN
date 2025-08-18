@@ -47,7 +47,7 @@ function Input({
                     onClick={handleClear}
                     className="text-gray-400 hover:text-white transition-colors flex items-center gap-1 text-sm"
                 >
-                    <FiRefreshCw size={14} /> Clear
+                    <FiRefreshCw size={14} /> გასუფთავება
                 </button>
             </div>
             <div className="relative">
