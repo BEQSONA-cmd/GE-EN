@@ -1,4 +1,3 @@
-
 const geArray: Record<string, string> = {
     ა: "a",
     ბ: "b",
